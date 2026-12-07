@@ -92,6 +92,18 @@ The dashboard tracks the following important KPIs:
 5. **Order status:** 12.6% of orders were cancelled (6.7%) or returned (5.9%), about ₹1.75M of reported sales. Completed orders bring in ₹12.60M.
 6. **Trends:** October peaked (~₹1.34M); November fell ~25% before recovering in December.
 
+ ## Repository Structure
+
+```
+├── README.md
+├── Ecommerce_Sales.ipynb                  # Cleaning + load to MySQL
+├── Ecommerce_Sales.sql                    # SQL queries
+├── ecommerce_sales_analysis_dataset.csv   # Raw data
+├── ecommerce_cleaned.csv                  # Cleaned data
+├── Ecommerce_Sales_Dashboard.pbix         # Power BI Dashboard
+└── dashboard.png                          # Dashboard screenshot
+
+```
 ## 🔄 Project Workflow
 
 ```text
